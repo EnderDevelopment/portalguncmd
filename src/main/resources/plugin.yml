@@ -1,0 +1,13 @@
+name: PortalGun
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  portalgun:
+    description: Gives you a working Portal Gun.
+    usage: /portalgun
+    permission: portalgun.use
+permissions:
+  portalgun.use:
+    description: Allows using the portal gun command.
+    default: true
